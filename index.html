@@ -11,9 +11,10 @@
 <meta property="og:image" content="https://raw.githubusercontent.com/MOTHER-MAKES/mothermakes.github.io/main/IMG-20261130-WA0090.jpg">
 <meta name="theme-color" content="#0A0608">
 <script>document.documentElement.classList.add('js')</script>
+<script>function mmNext(i){var l=(i.getAttribute('data-next')||'').split('|').filter(Boolean);if(l.length){i.setAttribute('data-next',l.slice(1).join('|'));i.src=l[0]}else{var f=i.parentNode,t=f.closest('.card').querySelector('h3'),d=document.createElement('div');d.className='fb';d.textContent=t?t.textContent:'';f.replaceChild(d,i)}}</script>
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,300;0,400;0,500;1,300;1,400&family=Jost:wght@300;400;500&display=swap">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,500;0,600;0,700;1,400;1,500;1,600&family=Jost:wght@300;400;500;600&display=swap">
 <style>
 :root{
   --obsidian:#0A0608;
@@ -190,6 +191,25 @@ html.js .rv.in{opacity:1;transform:none}
 .card:hover .frame{transform:translateY(-8px);box-shadow:0 60px 90px -30px rgba(0,0,0,.95),0 0 60px -10px rgba(226,207,163,.3)}
 .panel{background:radial-gradient(900px 560px at 85% 30%,rgba(226,207,163,.12),transparent 70%),linear-gradient(135deg,#3A1020,#1A0910 70%)}
 .fb{aspect-ratio:4/5;display:flex;align-items:center;justify-content:center;text-align:center;padding:36px;font-family:var(--display);font-style:italic;font-weight:300;font-size:34px;line-height:1.15;color:var(--champagne);background:radial-gradient(420px 320px at 50% 35%,rgba(122,26,48,.7),transparent 70%),var(--bottle)}
+
+body{font-weight:400;color:var(--ivory)}
+.pillar p,.step p,.card p,.head-row p,.panel-copy p.t,.final p.t,.hero .lead{font-weight:400;color:#D9CFC6}
+.hero .lead{color:#F3ECE0}
+.statement{font-weight:500}
+.hero h1{font-weight:600}
+.head-row h2,.h2,.panel-copy h2,.final h2,.card h3,.pillar h3,.step h3,.hero h1 em{font-weight:600;background:linear-gradient(100deg,#A9843F 0%,#FBF1D2 22%,#D4B46A 45%,#FBF1D2 68%,#A9843F 100%);background-size:220% auto;-webkit-background-clip:text;background-clip:text;-webkit-text-fill-color:transparent;animation:sheen 8s linear infinite}
+.hero h1 em{font-style:italic}
+.brand{font-weight:600}
+@keyframes sheen{to{background-position:-220% center}}
+.side a.t,.btn,.ulink{font-weight:500}
+.hero-fig img,.panel-img img,.frame img,.tile img{filter:contrast(1.1) saturate(1.12) brightness(.97) sepia(.07)}
+.hero-fig,.panel-img .pi{position:relative}
+.hero-fig::after,.frame::after,.tile::after{content:"";position:absolute;pointer-events:none;background:radial-gradient(ellipse at 50% 45%,transparent 52%,rgba(10,6,8,.5) 100%),linear-gradient(180deg,rgba(226,207,163,.07),transparent 30%,rgba(60,10,25,.28) 100%);mix-blend-mode:multiply}
+.hero-fig::after{inset:0}.frame::after{inset:10px}.tile{position:relative}.tile::after{inset:6px}
+.frame{padding:12px}.frame img{display:block}
+.cards{gap:80px 44px}.card h3{font-size:38px}
+.tile{transition:transform .6s ease,box-shadow .6s ease}.tile:hover{transform:translateY(-6px);box-shadow:0 40px 70px -25px rgba(0,0,0,.95),0 0 50px -10px rgba(226,207,163,.3)}
+@media (prefers-reduced-motion:reduce){.head-row h2,.h2,.panel-copy h2,.final h2,.card h3,.pillar h3,.step h3,.hero h1 em{animation:none}}
 </style>
 </head>
 <body>
@@ -257,7 +277,7 @@ html.js .rv.in{opacity:1;transform:none}
       </div>
       <div class="cards">
         <article class="card rv">
-          <div class="frame"><img loading="lazy" src="https://raw.githubusercontent.com/MOTHER-MAKES/mothermakes.github.io/main/Christmas%20Hampers%20for%20your%202024%20Year%20End%20Holiday!%20Celebrate%20your%20loved%20ones%20with%20the%20wamrth%20and%20(5).jpg" alt="Hamper Natal dan Tahun Baru MOTHERMAKES"></div>
+          <div class="frame"><img src="https://raw.githubusercontent.com/MOTHER-MAKES/mothermakes.github.io/main/christmas%20%26%20new%20year%20hampers%202021!price%2C%20further%20information%20and%20order%20through%20link%20in%20bio%23chris%20(1).jpg" data-next="https://raw.githubusercontent.com/MOTHER-MAKES/mothermakes.github.io/main/christmas%20%26%20new%20year%20hampers%202021%21price%2C%20further%20information%20and%20order%20through%20link%20in%20bio%23chris%20%281%29.jpg|https://raw.githubusercontent.com/MOTHER-MAKES/mothermakes.github.io/main/christmas%20%26%20new%20year%20hampers%202021!price%2C%20further%20information%20and%20order%20through%20link%20in%20bio%23chris%20(2).jpg|https://raw.githubusercontent.com/MOTHER-MAKES/mothermakes.github.io/main/christmas%20%26%20new%20year%20hampers%202021%21price%2C%20further%20information%20and%20order%20through%20link%20in%20bio%23chris%20%282%29.jpg|https://raw.githubusercontent.com/MOTHER-MAKES/mothermakes.github.io/main/christmas%20%26%20new%20year%20hampers%202021!price%2C%20further%20information%20and%20order%20through%20link%20in%20bio%23chris%20(3).jpg|https://raw.githubusercontent.com/MOTHER-MAKES/mothermakes.github.io/main/christmas%20%26%20new%20year%20hampers%202021%21price%2C%20further%20information%20and%20order%20through%20link%20in%20bio%23chris%20%283%29.jpg|https://raw.githubusercontent.com/MOTHER-MAKES/mothermakes.github.io/main/christmas%20%26%20new%20year%20hampers%202021!price%2C%20further%20information%20and%20order%20through%20link%20in%20bio%23chris.jpg|https://raw.githubusercontent.com/MOTHER-MAKES/mothermakes.github.io/main/christmas%20%26%20new%20year%20hampers%202021%21price%2C%20further%20information%20and%20order%20through%20link%20in%20bio%23chris.jpg|https://raw.githubusercontent.com/MOTHER-MAKES/mothermakes.github.io/main/Christmas%20Hampers%20for%20your%202024%20Year%20End%20Holiday!%20Celebrate%20your%20loved%20ones%20with%20the%20wamrth%20and%20(6).jpg|https://raw.githubusercontent.com/MOTHER-MAKES/mothermakes.github.io/main/Christmas%20Hampers%20for%20your%202024%20Year%20End%20Holiday%21%20Celebrate%20your%20loved%20ones%20with%20the%20wamrth%20and%20%286%29.jpg|https://raw.githubusercontent.com/MOTHER-MAKES/mothermakes.github.io/main/Christmas%20Hampers%20for%20your%202024%20Year%20End%20Holiday!%20Celebrate%20your%20loved%20ones%20with%20the%20wamrth%20and%20(5).jpg|https://raw.githubusercontent.com/MOTHER-MAKES/mothermakes.github.io/main/Christmas%20Hampers%20for%20your%202024%20Year%20End%20Holiday%21%20Celebrate%20your%20loved%20ones%20with%20the%20wamrth%20and%20%285%29.jpg" alt="Hamper Natal dan Tahun Baru MOTHERMAKES" onerror="mmNext(this)"></div>
           <div>
             <h3>Natal &amp; Tahun Baru</h3>
             <p>Kehangatan akhir tahun dalam satu kotak yang siap diberikan.</p>
@@ -265,7 +285,7 @@ html.js .rv.in{opacity:1;transform:none}
           </div>
         </article>
         <article class="card rv d1">
-          <div class="frame"><img loading="lazy" src="https://raw.githubusercontent.com/MOTHER-MAKES/mothermakes.github.io/main/Our%20recent%20available%20packages%20of%20Chinese%20New%20Year%202023%20Hampers%E2%80%94Seek%20more%20informations%20through%20th%20(1).jpg" alt="Hamper Imlek MOTHERMAKES"></div>
+          <div class="frame"><img src="https://raw.githubusercontent.com/MOTHER-MAKES/mothermakes.github.io/main/Our%20recent%20available%20packages%20of%20Chinese%20New%20Year%202023%20Hampers%E2%80%94Seek%20more%20informations%20through%20th%20(1).jpg" data-next="https://raw.githubusercontent.com/MOTHER-MAKES/mothermakes.github.io/main/Our%20recent%20available%20packages%20of%20Chinese%20New%20Year%202023%20Hampers%E2%80%94Seek%20more%20informations%20through%20th%20%281%29.jpg|https://raw.githubusercontent.com/MOTHER-MAKES/mothermakes.github.io/main/Our%20recent%20available%20packages%20of%20Chinese%20New%20Year%202023%20Hampers%E2%80%94Seek%20more%20informations%20through%20th%20(2).jpg|https://raw.githubusercontent.com/MOTHER-MAKES/mothermakes.github.io/main/Our%20recent%20available%20packages%20of%20Chinese%20New%20Year%202023%20Hampers%E2%80%94Seek%20more%20informations%20through%20th%20%282%29.jpg|https://raw.githubusercontent.com/MOTHER-MAKES/mothermakes.github.io/main/Our%20recent%20available%20packages%20of%20Chinese%20New%20Year%202023%20Hampers%E2%80%94Seek%20more%20informations%20through%20th%20(3).jpg|https://raw.githubusercontent.com/MOTHER-MAKES/mothermakes.github.io/main/Our%20recent%20available%20packages%20of%20Chinese%20New%20Year%202023%20Hampers%E2%80%94Seek%20more%20informations%20through%20th%20%283%29.jpg|https://raw.githubusercontent.com/MOTHER-MAKES/mothermakes.github.io/main/Our%20recent%20available%20packages%20of%20Chinese%20New%20Year%202023%20Hampers%E2%80%94Seek%20more%20informations%20through%20th.jpg|https://raw.githubusercontent.com/MOTHER-MAKES/mothermakes.github.io/main/Our%20recent%20available%20packages%20of%20Chinese%20New%20Year%202023%20Hampers%E2%80%94Seek%20more%20informations%20through%20th%20(4).jpg|https://raw.githubusercontent.com/MOTHER-MAKES/mothermakes.github.io/main/Our%20recent%20available%20packages%20of%20Chinese%20New%20Year%202023%20Hampers%E2%80%94Seek%20more%20informations%20through%20th%20%284%29.jpg|https://raw.githubusercontent.com/MOTHER-MAKES/mothermakes.github.io/main/Our%20recent%20available%20packages%20of%20Chinese%20New%20Year%202023%20Hampers%E2%80%94Seek%20more%20informations%20through%20th%20(5).jpg|https://raw.githubusercontent.com/MOTHER-MAKES/mothermakes.github.io/main/Our%20recent%20available%20packages%20of%20Chinese%20New%20Year%202023%20Hampers%E2%80%94Seek%20more%20informations%20through%20th%20%285%29.jpg|https://raw.githubusercontent.com/MOTHER-MAKES/mothermakes.github.io/main/Our%20recent%20available%20packages%20of%20Chinese%20New%20Year%202023%20Hampers%E2%80%94Seek%20more%20informations%20through%20th%20(6).jpg|https://raw.githubusercontent.com/MOTHER-MAKES/mothermakes.github.io/main/Our%20recent%20available%20packages%20of%20Chinese%20New%20Year%202023%20Hampers%E2%80%94Seek%20more%20informations%20through%20th%20%286%29.jpg|https://raw.githubusercontent.com/MOTHER-MAKES/mothermakes.github.io/main/Our%20recent%20available%20packages%20of%20Chinese%20New%20Year%202023%20Hampers%E2%80%94Seek%20more%20informations%20through%20th%20(7).jpg|https://raw.githubusercontent.com/MOTHER-MAKES/mothermakes.github.io/main/Our%20recent%20available%20packages%20of%20Chinese%20New%20Year%202023%20Hampers%E2%80%94Seek%20more%20informations%20through%20th%20%287%29.jpg|https://raw.githubusercontent.com/MOTHER-MAKES/mothermakes.github.io/main/Our%20recent%20available%20packages%20of%20Chinese%20New%20Year%202023%20Hampers%E2%80%94Seek%20more%20informations%20through%20th%20(8).jpg|https://raw.githubusercontent.com/MOTHER-MAKES/mothermakes.github.io/main/Our%20recent%20available%20packages%20of%20Chinese%20New%20Year%202023%20Hampers%E2%80%94Seek%20more%20informations%20through%20th%20%288%29.jpg|https://raw.githubusercontent.com/MOTHER-MAKES/mothermakes.github.io/main/Our%20recent%20available%20packages%20of%20Chinese%20New%20Year%202023%20Hampers%E2%80%94Seek%20more%20informations%20through%20th%20(9).jpg|https://raw.githubusercontent.com/MOTHER-MAKES/mothermakes.github.io/main/Our%20recent%20available%20packages%20of%20Chinese%20New%20Year%202023%20Hampers%E2%80%94Seek%20more%20informations%20through%20th%20%289%29.jpg" alt="Hamper Imlek MOTHERMAKES" onerror="mmNext(this)"></div>
           <div>
             <h3>Imlek</h3>
             <p>Rasa manis dan harapan baik untuk keluarga, rekan, dan mitra.</p>
@@ -273,7 +293,7 @@ html.js .rv.in{opacity:1;transform:none}
           </div>
         </article>
         <article class="card rv d2">
-          <div class="frame"><img loading="lazy" src="https://raw.githubusercontent.com/MOTHER-MAKES/mothermakes.github.io/main/Premium%20wijsman%20recipes%20for%20our%20Eid%20Hampers%20celebrating%20a%20blessed%20Idul%20Fitri%202026%20%E2%9C%A8Thoughtfully%20(1).jpg" alt="Hamper Idul Fitri MOTHERMAKES"></div>
+          <div class="frame"><img src="https://raw.githubusercontent.com/MOTHER-MAKES/mothermakes.github.io/main/Premium%20wijsman%20recipes%20for%20our%20Eid%20Hampers%20celebrating%20a%20blessed%20Idul%20Fitri%202026%20%E2%9C%A8Thoughtfully%20(2).jpg" data-next="https://raw.githubusercontent.com/MOTHER-MAKES/mothermakes.github.io/main/Premium%20wijsman%20recipes%20for%20our%20Eid%20Hampers%20celebrating%20a%20blessed%20Idul%20Fitri%202026%20%E2%9C%A8Thoughtfully%20%282%29.jpg|https://raw.githubusercontent.com/MOTHER-MAKES/mothermakes.github.io/main/Premium%20wijsman%20recipes%20for%20our%20Eid%20Hampers%20celebrating%20a%20blessed%20Idul%20Fitri%202026%20%E2%9C%A8Thoughtfully%20(3).jpg|https://raw.githubusercontent.com/MOTHER-MAKES/mothermakes.github.io/main/Premium%20wijsman%20recipes%20for%20our%20Eid%20Hampers%20celebrating%20a%20blessed%20Idul%20Fitri%202026%20%E2%9C%A8Thoughtfully%20%283%29.jpg|https://raw.githubusercontent.com/MOTHER-MAKES/mothermakes.github.io/main/Premium%20wijsman%20recipes%20for%20our%20Eid%20Hampers%20celebrating%20a%20blessed%20Idul%20Fitri%202026%20%E2%9C%A8Thoughtfully%20(4).jpg|https://raw.githubusercontent.com/MOTHER-MAKES/mothermakes.github.io/main/Premium%20wijsman%20recipes%20for%20our%20Eid%20Hampers%20celebrating%20a%20blessed%20Idul%20Fitri%202026%20%E2%9C%A8Thoughtfully%20%284%29.jpg|https://raw.githubusercontent.com/MOTHER-MAKES/mothermakes.github.io/main/Premium%20wijsman%20recipes%20for%20our%20Eid%20Hampers%20celebrating%20a%20blessed%20Idul%20Fitri%202026%20%E2%9C%A8Thoughtfully%20(5).jpg|https://raw.githubusercontent.com/MOTHER-MAKES/mothermakes.github.io/main/Premium%20wijsman%20recipes%20for%20our%20Eid%20Hampers%20celebrating%20a%20blessed%20Idul%20Fitri%202026%20%E2%9C%A8Thoughtfully%20%285%29.jpg|https://raw.githubusercontent.com/MOTHER-MAKES/mothermakes.github.io/main/Premium%20wijsman%20recipes%20for%20our%20Eid%20Hampers%20celebrating%20a%20blessed%20Idul%20Fitri%202026%20%E2%9C%A8Thoughtfully%20(6).jpg|https://raw.githubusercontent.com/MOTHER-MAKES/mothermakes.github.io/main/Premium%20wijsman%20recipes%20for%20our%20Eid%20Hampers%20celebrating%20a%20blessed%20Idul%20Fitri%202026%20%E2%9C%A8Thoughtfully%20%286%29.jpg|https://raw.githubusercontent.com/MOTHER-MAKES/mothermakes.github.io/main/Premium%20wijsman%20recipes%20for%20our%20Eid%20Hampers%20celebrating%20a%20blessed%20Idul%20Fitri%202026%20%E2%9C%A8Thoughtfully%20(7).jpg|https://raw.githubusercontent.com/MOTHER-MAKES/mothermakes.github.io/main/Premium%20wijsman%20recipes%20for%20our%20Eid%20Hampers%20celebrating%20a%20blessed%20Idul%20Fitri%202026%20%E2%9C%A8Thoughtfully%20%287%29.jpg|https://raw.githubusercontent.com/MOTHER-MAKES/mothermakes.github.io/main/Premium%20wijsman%20recipes%20for%20our%20Eid%20Hampers%20celebrating%20a%20blessed%20Idul%20Fitri%202026%20%E2%9C%A8Thoughtfully%20.jpg|https://raw.githubusercontent.com/MOTHER-MAKES/mothermakes.github.io/main/Premium%20wijsman%20recipes%20for%20our%20Eid%20Hampers%20celebrating%20a%20blessed%20Idul%20Fitri%202026%20%E2%9C%A8Thoughtfully%20(1).jpg|https://raw.githubusercontent.com/MOTHER-MAKES/mothermakes.github.io/main/Premium%20wijsman%20recipes%20for%20our%20Eid%20Hampers%20celebrating%20a%20blessed%20Idul%20Fitri%202026%20%E2%9C%A8Thoughtfully%20%281%29.jpg|https://raw.githubusercontent.com/MOTHER-MAKES/mothermakes.github.io/main/Premium%20wijsman%20recipes%20for%20our%20Eid%20Hampers%20celebrating%20a%20blessed%20Idul%20Fitri%202026%20%E2%9C%A8%EF%B8%8FThoughtfully%20(2).jpg|https://raw.githubusercontent.com/MOTHER-MAKES/mothermakes.github.io/main/Premium%20wijsman%20recipes%20for%20our%20Eid%20Hampers%20celebrating%20a%20blessed%20Idul%20Fitri%202026%20%E2%9C%A8%EF%B8%8FThoughtfully%20%282%29.jpg|https://raw.githubusercontent.com/MOTHER-MAKES/mothermakes.github.io/main/Premium%20wijsman%20recipes%20for%20our%20Eid%20Hampers%20celebrating%20a%20blessed%20Idul%20Fitri%202026%20%E2%9C%A8%EF%B8%8FThoughtfully%20(1).jpg|https://raw.githubusercontent.com/MOTHER-MAKES/mothermakes.github.io/main/Premium%20wijsman%20recipes%20for%20our%20Eid%20Hampers%20celebrating%20a%20blessed%20Idul%20Fitri%202026%20%E2%9C%A8%EF%B8%8FThoughtfully%20%281%29.jpg" alt="Hamper Idul Fitri MOTHERMAKES" onerror="mmNext(this)"></div>
           <div>
             <h3>Idul Fitri</h3>
             <p>Resep premium Wijsman untuk menyambut Lebaran dengan lebih istimewa.</p>
@@ -313,14 +333,14 @@ html.js .rv.in{opacity:1;transform:none}
       <div class="head-row rv">
         <h2 id="t-galeri">Dari dapur kami</h2>
       </div>
-      <div class="mosaic">
-        <figure class="tile rv"><img loading="lazy" src="https://raw.githubusercontent.com/MOTHER-MAKES/mothermakes.github.io/main/IMG-20261130-WA0091.jpg" alt="Kreasi hamper MOTHERMAKES 1"></figure>
-        <figure class="tile rv d1"><img loading="lazy" src="https://raw.githubusercontent.com/MOTHER-MAKES/mothermakes.github.io/main/IMG-20261130-WA0092.jpg" alt="Kreasi hamper MOTHERMAKES 2"></figure>
-        <figure class="tile rv d2"><img loading="lazy" src="https://raw.githubusercontent.com/MOTHER-MAKES/mothermakes.github.io/main/IMG-20261130-WA0093.jpg" alt="Kreasi hamper MOTHERMAKES 3"></figure>
-        <figure class="tile rv"><img loading="lazy" src="https://raw.githubusercontent.com/MOTHER-MAKES/mothermakes.github.io/main/IMG-20261130-WA0094.jpg" alt="Kreasi hamper MOTHERMAKES 4"></figure>
-        <figure class="tile rv d1"><img loading="lazy" src="https://raw.githubusercontent.com/MOTHER-MAKES/mothermakes.github.io/main/IMG-20261130-WA0095.jpg" alt="Kreasi hamper MOTHERMAKES 5"></figure>
-        <figure class="tile rv d2"><img loading="lazy" src="https://raw.githubusercontent.com/MOTHER-MAKES/mothermakes.github.io/main/IMG-20261130-WA0097.jpg" alt="Kreasi hamper MOTHERMAKES 6"></figure>
-      </div>
+      <div class="mosaic" id="mosaic">
+<figure class="tile"><img src="https://raw.githubusercontent.com/MOTHER-MAKES/mothermakes.github.io/main/IMG-20261130-WA0091.jpg" alt="Kreasi hamper MOTHERMAKES 1" onerror="this.closest('figure').remove()"></figure>
+<figure class="tile"><img src="https://raw.githubusercontent.com/MOTHER-MAKES/mothermakes.github.io/main/IMG-20261130-WA0092.jpg" alt="Kreasi hamper MOTHERMAKES 2" onerror="this.closest('figure').remove()"></figure>
+<figure class="tile"><img src="https://raw.githubusercontent.com/MOTHER-MAKES/mothermakes.github.io/main/IMG-20261130-WA0093.jpg" alt="Kreasi hamper MOTHERMAKES 3" onerror="this.closest('figure').remove()"></figure>
+<figure class="tile"><img src="https://raw.githubusercontent.com/MOTHER-MAKES/mothermakes.github.io/main/IMG-20261130-WA0094.jpg" alt="Kreasi hamper MOTHERMAKES 4" onerror="this.closest('figure').remove()"></figure>
+<figure class="tile"><img src="https://raw.githubusercontent.com/MOTHER-MAKES/mothermakes.github.io/main/IMG-20261130-WA0095.jpg" alt="Kreasi hamper MOTHERMAKES 5" onerror="this.closest('figure').remove()"></figure>
+<figure class="tile"><img src="https://raw.githubusercontent.com/MOTHER-MAKES/mothermakes.github.io/main/IMG-20261130-WA0097.jpg" alt="Kreasi hamper MOTHERMAKES 6" onerror="this.closest('figure').remove()"></figure>
+</div>
       <div class="ulink-wrap">
         <a class="ulink" href="https://instagram.com/mothermakes">Lihat arsip lengkap di Instagram @mothermakes</a>
       </div>
@@ -350,16 +370,28 @@ html.js .rv.in{opacity:1;transform:none}
 
 <script>
 (function(){
-  document.querySelectorAll('img').forEach(function(img){
-    function fail(){
-      var fr=img.closest('.frame'),tile=img.closest('.tile');
-      if(fr){var t=fr.closest('.card').querySelector('h3'),d=document.createElement('div');d.className='fb';d.textContent=t?t.textContent:'';img.replaceWith(d)}
-      else if(tile){tile.remove()}
-      else{img.style.visibility='hidden'}
-    }
-    img.addEventListener('error',fail);
-    if(img.complete && img.naturalWidth===0 && img.getAttribute('src')){fail()}
-  });
+  var B='https://raw.githubusercontent.com/MOTHER-MAKES/mothermakes.github.io/main/';
+  function urls(n){var a=encodeURIComponent(n),b=a.replace(/[!'()*]/g,function(c){return '%'+c.charCodeAt(0).toString(16).toUpperCase()});return a===b?[B+a+'.jpg']:[B+a+'.jpg',B+b+'.jpg']}
+  function grp(base,suf){var o=[];suf.forEach(function(x){urls(base+x).forEach(function(u){o.push(u)})});return o}
+  var N=[' (1)',' (2)',' (3)',' (4)',' (5)',' (6)',' (7)',' (8)',' (9)',''];
+  var X24='Christmas Hampers for your 2024 Year End Holiday! Celebrate your loved ones with the wamrth and';
+  var X21='christmas & new year hampers 2021!price, further information and order through link in bio#chris';
+  var IM='Our recent available packages of Chinese New Year 2023 Hampers\u2014Seek more informations through th';
+  var EID='Premium wijsman recipes for our Eid Hampers celebrating a blessed Idul Fitri 2026 \u2728Thoughtfully';
+  var SETS={
+    natal:[grp(X24,N),grp(X21,N)],
+    imlek:[grp(IM,N)],
+    eid:[grp(EID,N.concat([' '])),grp(EID.replace('\u2728','\u2728\uFE0F'),N.concat([' ']))]
+  };
+  function load(u){return new Promise(function(r){var i=new Image();i.onload=function(){r(i.naturalWidth>1?i:null)};i.onerror=function(){r(null)};i.src=u})}
+  function best(list){return Promise.all(list.map(load)).then(function(a){a=a.filter(Boolean);if(!a.length)return null;a.sort(function(x,y){return y.naturalWidth*y.naturalHeight-x.naturalWidth*x.naturalHeight});return a[0]})}
+  function pick(groups,k){if(k>=groups.length)return Promise.resolve(null);return best(groups[k]).then(function(r){return r||pick(groups,k+1)})}
+  var mo=document.getElementById('mosaic'),L=[];
+  for(var n=98;n<=111;n++){L.push(B+'IMG-20261130-WA'+('0000'+n).slice(-4)+'.jpg')}
+  Promise.all(L.map(load)).then(function(a){a.forEach(function(img,i){
+    if(!img||img.naturalWidth<700)return;
+    var f=document.createElement('figure');f.className='tile';img.alt='Kreasi hamper MOTHERMAKES '+(i+7);f.appendChild(img);mo.appendChild(f)})});
+  document.querySelectorAll('.hero-bg,.hero-fig img,.panel-img img').forEach(function(img){img.addEventListener('error',function(){img.style.visibility='hidden'})});
   var items=document.querySelectorAll('.rv');
   if(!('IntersectionObserver' in window)){
     items.forEach(function(el){el.classList.add('in')});
