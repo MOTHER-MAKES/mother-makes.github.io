@@ -103,7 +103,7 @@ h2.h{font-family:var(--display);font-weight:600;font-size:clamp(36px,4.4vw,62px)
 .step p{font-size:16px;color:var(--muted)}
 .steps-sec .pop{max-width:420px;justify-self:center}
 
-/* gallery: photo only, text panels cropped away */
+/* gallery */
 .galeri{background:var(--obsidian);padding:130px 0 190px;border-top:1px solid var(--line)}
 .mosaic{display:grid;grid-template-columns:repeat(auto-fill,minmax(270px,1fr));gap:22px;align-items:start}
 .tile{margin:0;padding:6px;background:linear-gradient(145deg,rgba(226,207,163,.4),rgba(226,207,163,.05) 45%,rgba(226,207,163,.3));transition:transform .6s,box-shadow .6s}
@@ -127,7 +127,7 @@ h2.h{font-family:var(--display);font-weight:600;font-size:clamp(36px,4.4vw,62px)
 .foot .wrap{display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:16px 40px;padding-top:44px;padding-bottom:44px}
 .foot .brand{font-size:16px}.foot p{font-size:14px;color:var(--muted)}
 
-/* motion: one orchestrated rise for the popped-out models */
+/* motion */
 html.js .rise{opacity:0;transform:translateY(70px) scale(.97);transition:opacity 1.4s ease,transform 1.4s cubic-bezier(.2,.7,.2,1)}
 html.js .rise.in{opacity:1;transform:none}
 
@@ -171,7 +171,6 @@ html.js .rise.in{opacity:1;transform:none}
 </header>
 
 <main id="atas">
-  <!-- HERO: model 1, full photo -->
   <section class="cine hero" aria-labelledby="judul">
     <img class="cine-img" src="https://raw.githubusercontent.com/MOTHER-MAKES/mothermakes.github.io/main/121a7433-0eff-45db-a34e-70bcbfd55759.webp" alt="Model membawa hamper MOTHERMAKES dalam balutan cheongsam hijau zamrud" fetchpriority="high">
     <div class="wrap cine-in"><div class="cine-txt">
@@ -181,10 +180,9 @@ html.js .rise.in{opacity:1;transform:none}
     </div></div>
   </section>
 
-  <!-- FILOSOFI: model 2 cutout pops over the hero edge -->
   <section id="filosofi" class="intro" aria-labelledby="t-filosofi">
     <div class="wrap intro-grid">
-      <div class="pop rise"><img src="https://raw.githubusercontent.com/MOTHER-MAKES/mothermakes.github.io/main/d11bf1e5-0991-40e2-bc3c-47205a42978f.webp" alt="Model pria menyajikan kue lapis dan nastar MOTHERMAKES" loading="lazy"></div>
+      <div class="pop rise"><img src="https://raw.githubusercontent.com/MOTHER-MAKES/mothermakes.github.io/main/1c4f0814-1279-4b84-a944-8adf8dad5880.webp" alt="Model pria menyajikan kue lapis dan nastar MOTHERMAKES" loading="lazy"></div>
       <div>
         <h2 id="t-filosofi" class="statement">Hadiah terbaik hadir dengan tenang. Rapi, harum, dan membuat penerimanya merasa dipilih.</h2>
         <div class="pillars">
@@ -207,9 +205,8 @@ html.js .rise.in{opacity:1;transform:none}
     </div>
   </section>
 
-  <!-- KORPORAT: model 2, full photo -->
   <section class="cine corp" aria-labelledby="t-korporat">
-    <img class="cine-img" loading="lazy" src="https://raw.githubusercontent.com/MOTHER-MAKES/mothermakes.github.io/main/19792822-3334-4b90-beee-efe36c2493fc.webp" alt="Model pria dengan jas beludru di antara hamper MOTHERMAKES">
+    <img class="cine-img" loading="lazy" src="https://raw.githubusercontent.com/MOTHER-MAKES/mothermakes.github.io/main/fb8888a0-9a38-4d45-8465-a6a229846ff6.webp" alt="Model pria dengan jas beludru di antara hamper MOTHERMAKES">
     <div class="wrap cine-in"><div class="cine-txt">
       <p class="small">Untuk perusahaan</p>
       <h2 id="t-korporat" class="h gt">Hadiah yang membawa nama perusahaan Anda dengan anggun.</h2>
@@ -218,7 +215,6 @@ html.js .rise.in{opacity:1;transform:none}
     </div></div>
   </section>
 
-  <!-- LANGKAH: model 1 cutout -->
   <section id="pemesanan" class="steps-sec" aria-labelledby="t-pesan">
     <div class="wrap steps-grid">
       <div>
@@ -242,7 +238,6 @@ html.js .rise.in{opacity:1;transform:none}
     </div>
   </section>
 
-  <!-- FINAL: family photo as backdrop, family cutout pops up -->
   <section class="final" aria-labelledby="t-final">
     <img class="final-bg" loading="lazy" src="https://raw.githubusercontent.com/MOTHER-MAKES/mothermakes.github.io/main/9f2799d1-9efb-409c-8251-61a9a385c1d2.webp" alt="" aria-hidden="true">
     <div class="wrap">
@@ -266,16 +261,18 @@ html.js .rise.in{opacity:1;transform:none}
   function urls(n){var a=encodeURIComponent(n),b=a.replace(/[!'()*]/g,function(c){return '%'+c.charCodeAt(0).toString(16).toUpperCase()});return a===b?[B+a+'.jpg']:[B+a+'.jpg',B+b+'.jpg']}
   function grp(base,suf){var o=[];suf.forEach(function(x){urls(base+x).forEach(function(u){o.push(u)})});return o}
   var N=[' (1)',' (2)',' (3)',' (4)',' (5)',' (6)',' (7)',' (8)',' (9)',''];
-  var X24='Christmas Hampers for your 2024 Year End Holiday! Celebrate your loved ones with the wamrth and';
-  var X21='christmas & new year hampers 2021!price, further information and order through link in bio#chris';
   var IM='Our recent available packages of Chinese New Year 2023 Hampers\u2014Seek more informations through th';
   var EID='Premium wijsman recipes for our Eid Hampers celebrating a blessed Idul Fitri 2026 \u2728Thoughtfully';
-  var SETS={natal:[grp(X24,N),grp(X21,N)],imlek:[grp(IM,N)],eid:[grp(EID,N.concat([' '])),grp(EID.replace('\u2728','\u2728\uFE0F'),N.concat([' ']))]};
-  function load(u){return new Promise(function(r){var i=new Image();i.onload=function(){r(i.naturalWidth>1?i:null)};i.onerror=function(){r(null)};i.src=u})}
-  function best(l){return Promise.all(l.map(load)).then(function(a){a=a.filter(Boolean);if(!a.length)return null;a.sort(function(x,y){return y.naturalWidth*y.naturalHeight-x.naturalWidth*x.naturalHeight});return a[0]})}
+  var SETS={
+    natal:[[B+'IMG-20261130-WA0105.jpg']],
+    imlek:[grp(IM,N)],
+    eid:[grp(EID,N.concat([' '])),grp(EID.replace('\u2728','\u2728\uFE0F'),N.concat([' ']))]
+  };
+  function load(u,cors){return new Promise(function(r){var i=new Image();if(cors)i.crossOrigin='anonymous';i.onload=function(){r(i.naturalWidth>1?i:null)};i.onerror=function(){r(null)};i.src=u})}
+  function best(l){return Promise.all(l.map(function(u){return load(u)})).then(function(a){a=a.filter(Boolean);if(!a.length)return null;a.sort(function(x,y){return y.naturalWidth*y.naturalHeight-x.naturalWidth*x.naturalHeight});return a[0]})}
   function pick(g,k){if(k>=g.length)return Promise.resolve(null);return best(g[k]).then(function(r){return r||pick(g,k+1)})}
 
-  /* category cards: crop to the centre of the photo */
+  /* category cards */
   document.querySelectorAll('.ig').forEach(function(box){
     pick(SETS[box.getAttribute('data-set')],0).then(function(img){
       if(img){img.alt=box.getAttribute('data-alt');box.appendChild(img)}
@@ -283,16 +280,36 @@ html.js .rise.in{opacity:1;transform:none}
     });
   });
 
-  /* gallery: keep only the photo area of each poster (cuts top label + bottom price panel) */
-  var mo=document.getElementById('mosaic'),L=[];
-  [91,92,93,94,95].concat([97,98,99,100,101,102,103,104,105,106,107,108,109,110,111]).forEach(function(n){L.push(B+'IMG-20261130-WA'+('0000'+n).slice(-4)+'.jpg')});
-  Promise.all(L.map(load)).then(function(a){a.forEach(function(img,i){
+  /* gallery */
+  var HIDE=[]; /* cadangan manual: isi nomor foto yang mau dibuang, contoh [93,99] */
+  var NOMOR=location.search.indexOf('nomor')>-1;
+  var NUMS=[91,92,93,94,95,97,98,99,100,101,102,103,104,105,106,107,108,109,110,111].filter(function(n){return HIDE.indexOf(n)<0});
+  var mo=document.getElementById('mosaic');
+  var L=NUMS.map(function(n){return B+'IMG-20261130-WA'+('0000'+n).slice(-4)+'.jpg'});
+
+  /* deteksi gambar yang cuma tulisan di atas warna polos (poster info order) */
+  function isText(img){
+    try{
+      var c=document.createElement('canvas');c.width=c.height=24;
+      var x=c.getContext('2d');x.drawImage(img,0,0,24,24);
+      var d=x.getImageData(0,0,24,24).data,m={},k,i;
+      for(i=0;i<d.length;i+=4){k=(d[i]>>6)*16+(d[i+1]>>6)*4+(d[i+2]>>6);m[k]=(m[k]||0)+1}
+      var v=Object.keys(m).map(function(q){return m[q]/576});
+      var top=Math.max.apply(null,v),n=v.filter(function(s){return s>=.03}).length;
+      return top>=.6&&n<=4;
+    }catch(e){return false}
+  }
+
+  Promise.all(L.map(function(u){return load(u,true)})).then(function(a){a.forEach(function(img,i){
     if(!img||img.naturalWidth<500)return;
+    if(!NOMOR&&isText(img))return;
     var r=img.naturalHeight/img.naturalWidth,f=document.createElement('figure'),w=document.createElement('div');
     f.className='tile';w.className='ph';img.alt='Kreasi hamper MOTHERMAKES '+(i+1);
     if(r>1.4){w.style.aspectRatio='1/'+(0.55*r).toFixed(3);img.style.marginTop='-'+(12*r).toFixed(2)+'%'}
     else{w.style.aspectRatio='1/1';img.style.cssText='width:100%;height:100%;object-fit:cover'}
-    w.appendChild(img);f.appendChild(w);mo.appendChild(f)})});
+    w.appendChild(img);f.appendChild(w);
+    if(NOMOR){var c=document.createElement('p');c.textContent=NUMS[i]+(isText(img)?' (tulisan)':'');c.style.cssText='position:absolute;z-index:2;margin:8px;padding:2px 10px;background:#000;color:#fff;font-size:16px';f.style.position='relative';f.insertBefore(c,w)}
+    mo.appendChild(f)})});
 
   var items=document.querySelectorAll('.rise');
   if(!('IntersectionObserver' in window)){items.forEach(function(e){e.classList.add('in')});return}
