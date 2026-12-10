@@ -226,6 +226,14 @@ html.js .rise.soft.in{transform:none}
   .corp .cine-img{height:min(128vw,720px)}
   .corp .cine-in{padding-top:min(120vw,675px)}
 }
+/* mobile gallery: two columns, gently staggered like a photo wall */
+@media (max-width:860px){
+  .mosaic{grid-template-columns:repeat(2,minmax(0,1fr));gap:12px}
+  .tile{padding:4px}
+  .tile::after{inset:3px}
+  .tile:nth-child(even){margin-top:26px}
+  .galeri .more{margin-top:70px}
+}
 </style>
 </head>
 <body>
