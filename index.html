@@ -294,6 +294,13 @@ html.js .rise.soft.in{transform:none}
   .fig.r img{margin-right:auto;margin-left:-6%}
   .duo{gap:12px;margin-top:60px}
 }
+/* minimalist frames: one gold hairline with a thin air gap */
+.frame,.tile{background:none;border:1px solid rgba(226,207,163,.4)}
+.frame{padding:6px;box-shadow:0 30px 60px -34px #000}
+.tile{padding:5px}
+.frame::after,.tile::after{display:none}
+.card:hover .frame{box-shadow:0 40px 70px -34px #000,0 0 40px -14px rgba(226,207,163,.25)}
+.tile:hover{box-shadow:0 30px 60px -30px #000,0 0 36px -14px rgba(226,207,163,.22)}
 </style>
 </head>
 <body>
