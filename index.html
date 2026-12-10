@@ -179,7 +179,6 @@ body{letter-spacing:.01em}
 .lead{font-family:var(--display);font-style:italic;font-weight:500;font-size:clamp(21px,2vw,27px);line-height:1.5}
 .strip{margin-top:36px;font-size:11px;letter-spacing:.26em;text-transform:uppercase;color:var(--champagne);opacity:.85;line-height:2.1}
 .head-row h2.h::after{content:"";display:block;width:76px;height:1px;margin-top:24px;background:var(--gold)}
-.hero .cine-img{animation:drift 26s ease-in-out infinite alternate;transform-origin:62% 80%}
 @keyframes drift{from{transform:scale(1.03)}to{transform:scale(1.11)}}
 .frame,.tile{position:relative}
 .frame::after,.tile::after{content:"";position:absolute;inset:4px;border:1px solid rgba(226,207,163,.32);pointer-events:none;z-index:3}
@@ -200,8 +199,6 @@ html.js .rise.soft.in{transform:none}
 @media (prefers-reduced-motion:reduce){.hero .cine-img{animation:none}}
 
 /* ===== product-first spotlight, symmetric nav ===== */
-.hero::before{background:radial-gradient(520px 360px at 74% 76%,rgba(255,206,130,.22),transparent 70%),linear-gradient(180deg,rgba(10,6,8,.38),transparent 38%),radial-gradient(700px 500px at 0% 100%,rgba(122,26,48,.6),transparent 70%),linear-gradient(180deg,transparent 70%,var(--obsidian))}
-.corp::before{background:radial-gradient(520px 340px at 70% 72%,rgba(255,206,130,.24),transparent 70%),linear-gradient(180deg,rgba(10,6,8,.3),transparent 35%),radial-gradient(700px 500px at 0% 100%,rgba(122,26,48,.6),transparent 70%),linear-gradient(180deg,transparent 70%,var(--obsidian))}
 .btn-gold{position:relative;overflow:hidden}
 .btn-gold::after{content:"";position:absolute;inset:0;background:linear-gradient(105deg,transparent 40%,rgba(255,255,255,.5) 50%,transparent 60%);transform:translateX(-120%);animation:glint 6s ease-in-out infinite}
 @keyframes glint{0%,65%{transform:translateX(-120%)}100%{transform:translateX(120%)}}
@@ -214,12 +211,13 @@ html.js .rise.soft.in{transform:none}
   .top .brand{font-size:clamp(22px,2.3vw,32px);letter-spacing:.3em}
 }
 @media (max-width:860px){
-  .hero::before{background:radial-gradient(420px 300px at 64% 36%,rgba(255,206,130,.22),transparent 70%),linear-gradient(180deg,rgba(10,6,8,.3),transparent 30%),radial-gradient(700px 500px at 0% 100%,rgba(122,26,48,.6),transparent 70%),linear-gradient(180deg,transparent 70%,var(--obsidian))}
-  .corp::before{background:radial-gradient(420px 300px at 46% 36%,rgba(255,206,130,.22),transparent 70%),radial-gradient(700px 500px at 0% 100%,rgba(122,26,48,.6),transparent 70%),linear-gradient(180deg,transparent 70%,var(--obsidian))}
   .side a.t{font-size:11px;letter-spacing:.14em}
   .side .btn{min-height:40px;padding:0 18px;font-size:11px}
 }
 @media (prefers-reduced-motion:reduce){.btn-gold::after{animation:none}}
+.gt{padding-bottom:.16em}
+.hero h1,h2.h{line-height:1.16}
+.pillar h3,.card h3{line-height:1.25}
 </style>
 </head>
 <body>
