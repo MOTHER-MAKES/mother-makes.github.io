@@ -243,6 +243,24 @@ html.js .rise.soft.in{transform:none}
   .tile:nth-child(even){margin-top:17%}
   .galeri .more{margin-top:70px}
 }
+/* nastar signature */
+.nastar{position:relative;overflow:hidden;border-top:1px solid var(--line);padding:130px 0 150px;background:radial-gradient(900px 560px at 74% 28%,rgba(226,190,120,.16),transparent 70%),linear-gradient(180deg,var(--night),var(--obsidian))}
+.ngrid{display:grid;grid-template-columns:minmax(0,1.05fr) minmax(0,.95fr);gap:56px;align-items:center}
+.ntxt .small{margin-bottom:18px}
+.nlead{margin:24px 0 8px;font-family:var(--display);font-style:italic;font-weight:500;font-size:clamp(21px,2vw,26px);line-height:1.5;color:var(--ivory)}
+.ntxt .pillars{margin-top:30px}
+.ngrid .pop{max-width:520px;justify-self:center}
+.ngrid .pop img{filter:drop-shadow(0 44px 38px rgba(0,0,0,.8)) drop-shadow(0 0 46px rgba(226,190,120,.28)) contrast(1.05) saturate(1.14)}
+.nbanner{max-width:900px;margin:120px auto 0}
+.nb{aspect-ratio:4/3;overflow:hidden;background:var(--bottle)}
+.nb img{width:100%;height:100%;object-fit:cover;object-position:50% 70%;filter:contrast(1.05) saturate(1.1)}
+@media (max-width:860px){
+  .nastar{padding:90px 0 100px}
+  .ngrid{grid-template-columns:1fr;gap:30px}
+  .ngrid .pop{order:-1;max-width:360px}
+  .nbanner{margin-top:70px}
+  .nb{aspect-ratio:4/5}
+}
 </style>
 </head>
 <body>
@@ -277,6 +295,27 @@ html.js .rise.soft.in{transform:none}
           <div class="pillar"><h3 class="gt">Dilayani personal</h3><p>Setiap pesanan dibicarakan langsung lewat WhatsApp, dari pilihan isi sampai jumlah dan tanggal.</p></div>
         </div>
       </div>
+    </div>
+  </section>
+
+  <!-- NASTAR: signature product -->
+  <section id="nastar" class="nastar" aria-labelledby="t-nastar">
+    <div class="wrap">
+      <div class="ngrid">
+        <div class="ntxt">
+          <p class="small">Signature</p>
+          <h2 id="t-nastar" class="h gt">Nastar, mahkota MOTHERMAKES.</h2>
+          <p class="nlead">Sajian yang paling lekat dengan nama kami: berkilau keemasan, tersusun rapi, dan siap menjadi pusat perhatian di meja perayaan Anda.</p>
+          <div class="pillars">
+            <div class="pillar"><h3 class="gt">Berkilau keemasan</h3><p>Permukaannya mengilap hangat, terlihat menggoda bahkan sebelum kotaknya dibuka.</p></div>
+            <div class="pillar"><h3 class="gt">Tersusun rapi</h3><p>Butir demi butir berjajar dalam kotak bening bernuansa emas.</p></div>
+            <div class="pillar"><h3 class="gt">Resep premium</h3><p>Dibuat dari resep premium berbahan Wijsman.</p></div>
+          </div>
+          <div class="cta"><a class="btn btn-gold" href="https://wa.me/628161616185?text=Halo%20MOTHERMAKES%2C%20saya%20ingin%20memesan%20nastar.">Pesan nastar</a></div>
+        </div>
+        <div class="pop rise"><img src="8b9d92ed-f8e4-4607-99d5-c5a1933de1fb.webp" alt="Sekotak nastar MOTHERMAKES berkilau keemasan" loading="lazy"></div>
+      </div>
+      <div class="frame nbanner rise soft"><div class="nb"><img src="71836ed1-1056-49cc-9506-4929ce6cd92a.webp" alt="Nastar MOTHERMAKES di atas beludru anggur" loading="lazy"></div></div>
     </div>
   </section>
 
