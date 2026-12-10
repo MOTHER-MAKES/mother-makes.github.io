@@ -218,6 +218,14 @@ html.js .rise.soft.in{transform:none}
 .gt{padding-bottom:.16em}
 .hero h1,h2.h{line-height:1.16}
 .pillar h3,.card h3{line-height:1.25}
+/* mobile: photo on top with a fixed height, text always starts below it (never over the product) */
+@media (max-width:860px){
+  .cine-img,.corp .cine-img{width:100%;bottom:auto;-webkit-mask-image:linear-gradient(180deg,#000 86%,transparent);mask-image:linear-gradient(180deg,#000 86%,transparent)}
+  .cine-img{height:min(124vw,700px)}
+  .cine-in{padding-top:min(116vw,655px)}
+  .corp .cine-img{height:min(128vw,720px)}
+  .corp .cine-in{padding-top:min(120vw,675px)}
+}
 </style>
 </head>
 <body>
