@@ -13,7 +13,7 @@
 <script>document.documentElement.classList.add('js')</script>
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,500;0,600;1,400;1,500&family=Jost:wght@300;400;500&display=swap">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,500;0,600;0,700;1,400;1,500&family=Jost:wght@300;400;500&display=swap">
 <style>
 :root{--obsidian:#0A0608;--night:#120A0E;--bottle:#2B0E19;--champagne:#E2CFA3;--soft:#F4E8C8;--bronze:#A98748;--ivory:#F3ECE0;--muted:#D2C7BF;--line:rgba(226,207,163,.28);
 --gold:linear-gradient(135deg,#A98748 0%,#F4E8C8 45%,#A98748 100%);
@@ -163,6 +163,39 @@ html.js .rise.in{opacity:1;transform:none}
   .final .wrap>div{text-align:center;display:flex;flex-direction:column;align-items:center}
 }
 @media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}.gt{animation:none}html.js .rise{opacity:1;transform:none;transition:none}.btn,.frame,.tile{transition:none}}
+
+/* ===== prestige layer ===== */
+::selection{background:var(--champagne);color:#1A1407}
+body{letter-spacing:.01em}
+.brand{font-weight:700;letter-spacing:.4em}
+.top .brand{font-size:clamp(23px,2.4vw,34px);filter:drop-shadow(0 0 14px rgba(226,207,163,.28))}
+.final .brand{font-size:clamp(30px,3.8vw,50px)}
+.foot .brand{font-size:21px}
+.side a.t{text-transform:uppercase;font-size:12px;letter-spacing:.22em}
+.btn{text-transform:uppercase;font-size:12.5px;letter-spacing:.22em}
+.small{text-transform:uppercase;letter-spacing:.32em;font-size:12px}
+.eyebrow{display:flex;align-items:center;gap:16px;margin-bottom:26px}
+.eyebrow::before{content:"";width:52px;height:1px;background:var(--champagne)}
+.lead{font-family:var(--display);font-style:italic;font-weight:500;font-size:clamp(21px,2vw,27px);line-height:1.5}
+.strip{margin-top:36px;font-size:11px;letter-spacing:.26em;text-transform:uppercase;color:var(--champagne);opacity:.85;line-height:2.1}
+.head-row h2.h::after{content:"";display:block;width:76px;height:1px;margin-top:24px;background:var(--gold)}
+.hero .cine-img{animation:drift 26s ease-in-out infinite alternate;transform-origin:70% 40%}
+@keyframes drift{from{transform:scale(1.03)}to{transform:scale(1.11)}}
+.frame,.tile{position:relative}
+.frame::after,.tile::after{content:"";position:absolute;inset:4px;border:1px solid rgba(226,207,163,.32);pointer-events:none;z-index:3}
+/* cinematic grade for every archive photo: teal-black shadows, warm gold highlights, wine vignette */
+.ph,.ig{position:relative}
+.ph img,.ig img,.ig canvas{filter:contrast(1.14) saturate(.9) brightness(.88) sepia(.14) hue-rotate(-6deg)}
+.ph::before,.ig::before{content:"";position:absolute;inset:0;z-index:2;pointer-events:none;background:linear-gradient(155deg,rgba(236,196,120,.30),rgba(122,26,48,.34));mix-blend-mode:soft-light}
+.ph::after,.ig::after{content:"";position:absolute;inset:0;z-index:2;pointer-events:none;transition:opacity .7s;background:radial-gradient(ellipse at 50% 45%,transparent 38%,rgba(10,6,8,.62) 100%),linear-gradient(180deg,rgba(10,6,8,.05) 55%,rgba(10,6,8,.5));mix-blend-mode:multiply}
+.tile:hover .ph::after,.card:hover .ig::after{opacity:.45}
+html.js .rise.soft{transform:translateY(36px)}
+html.js .rise.soft.in{transform:none}
+@media (max-width:860px){
+  .top .brand{font-size:25px;letter-spacing:.34em}
+  .eyebrow::before{width:32px}
+}
+@media (prefers-reduced-motion:reduce){.hero .cine-img{animation:none}}
 </style>
 </head>
 <body>
@@ -178,9 +211,11 @@ html.js .rise.in{opacity:1;transform:none}
   <section class="cine hero" aria-labelledby="judul">
     <img class="cine-img" src="https://raw.githubusercontent.com/MOTHER-MAKES/mothermakes.github.io/main/121a7433-0eff-45db-a34e-70bcbfd55759.webp" alt="Model membawa hamper MOTHERMAKES dalam balutan cheongsam hijau zamrud" fetchpriority="high">
     <div class="wrap cine-in"><div class="cine-txt">
+      <p class="small eyebrow">Artisan Bakery &amp; Hamper Musiman</p>
       <h1 id="judul" class="gt">Kehangatan yang layak dikenang.</h1>
       <p class="lead">Hamper kue dan kudapan artisan untuk Natal, Imlek, Idul Fitri, dan setiap momen yang pantas dirayakan.</p>
       <div class="cta"><a class="btn btn-gold" href="https://wa.me/628161616185?text=Halo%20MOTHERMAKES%2C%20saya%20ingin%20memesan%20hamper.">Pesan via WhatsApp</a><a class="ulink" href="#koleksi">Lihat koleksi</a></div>
+      <p class="strip">Resep premium Wijsman &middot; Pelayanan personal via WhatsApp &middot; Slot pesanan terbatas setiap musim</p>
     </div></div>
   </section>
 
@@ -303,7 +338,7 @@ html.js .rise.in{opacity:1;transform:none}
       c.width=img.naturalWidth;c.height=Math.round(img.naturalHeight*f);
       c.getContext('2d').drawImage(img,0,0,c.width,c.height,0,0,c.width,c.height);
       c.setAttribute('role','img');c.setAttribute('aria-label',box.getAttribute('data-alt'));
-      c.style.cssText='display:block;width:100%;height:100%;object-fit:cover;object-position:50% 40%;filter:contrast(1.08) saturate(1.1)';
+      c.style.cssText='display:block;width:100%;height:100%;object-fit:cover;object-position:50% 40%';
       box.appendChild(c);
     });
   }
@@ -317,7 +352,7 @@ html.js .rise.in{opacity:1;transform:none}
   });
 
   /* gallery */
-  var HIDE=[95,97,107]; /* 3 gambar tulisan order (CLOSE ORDER, DELIVERIES, 16-25 December) */
+  var HIDE=[95,97,104,107]; /* 3 poster tulisan order + 1 pola Natal (104) */
   var NOMOR=location.search.indexOf('nomor')>-1;
   var NUMS=[91,92,93,94,95,97,98,99,100,101,102,103,104,105,106,107,108,109,110,111].filter(function(n){return HIDE.indexOf(n)<0});
   var mo=document.getElementById('mosaic');
@@ -333,6 +368,7 @@ html.js .rise.in{opacity:1;transform:none}
     if(NOMOR){var c=document.createElement('p');c.textContent=NUMS[i];c.style.cssText='position:absolute;z-index:2;margin:8px;padding:2px 10px;background:#000;color:#fff;font-size:16px';f.style.position='relative';f.insertBefore(c,w)}
     mo.appendChild(f)})});
 
+  document.querySelectorAll('.head-row,.card,.pillar,.step,.cine-txt').forEach(function(e){e.classList.add('rise','soft')});
   var items=document.querySelectorAll('.rise');
   if(!('IntersectionObserver' in window)){items.forEach(function(e){e.classList.add('in')});return}
   var io=new IntersectionObserver(function(es){es.forEach(function(e){if(e.isIntersecting){e.target.classList.add('in');io.unobserve(e.target)}})},{threshold:.15});
