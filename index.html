@@ -261,16 +261,17 @@ html.js .rise.soft.in{transform:none}
   .nbanner{margin-top:70px}
   .nb{aspect-ratio:4/5}
 }
-/* perayaan: Natal & Idul Fitri */
+/* perayaan: Imlek, Natal & Idul Fitri */
 .perayaan{position:relative;overflow:hidden;padding:130px 0 130px;border-top:1px solid var(--line);background:linear-gradient(180deg,var(--obsidian),var(--night))}
 .perayaan .head-row{margin-bottom:0}
-.tabs{display:flex;gap:10px;margin:40px 0 70px}
+.tabs{display:flex;flex-wrap:wrap;gap:10px;margin:40px 0 70px}
 .tabs button{font:500 12px var(--body);letter-spacing:.24em;text-transform:uppercase;color:var(--muted);background:none;border:1px solid var(--line);padding:0 32px;min-height:48px;cursor:pointer;transition:all .4s}
 .tabs button:hover{border-color:var(--champagne);color:var(--champagne)}
 .tabs button[aria-selected="true"]{color:#1A1407;background:var(--gold);border-color:#CDB074}
 .sea[hidden]{display:none}
 .sea:not([hidden]){animation:seaIn .9s ease both}
 @keyframes seaIn{from{opacity:0;transform:translateY(20px)}}
+.sea-imlek{--glow:rgba(170,22,32,.62);--glow2:rgba(214,160,64,.34)}
 .sea-natal{--glow:rgba(122,26,48,.6);--glow2:rgba(30,90,60,.35)}
 .sea-eid{--glow:rgba(20,110,80,.5);--glow2:rgba(200,160,80,.28)}
 .stage{position:relative;isolation:isolate;display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.1fr) minmax(0,1fr);gap:8px;align-items:end}
@@ -369,12 +370,22 @@ html.js .rise.soft.in{transform:none}
     </div>
   </section>
 
-  <!-- PERAYAAN: Natal & Idul Fitri -->
+  <!-- PERAYAAN: Imlek, Natal & Idul Fitri -->
   <section id="perayaan" class="perayaan" aria-labelledby="t-perayaan">
     <div class="wrap">
       <div class="head-row"><h2 id="t-perayaan" class="h gt">Setiap perayaan punya ceritanya.</h2></div>
-      <div class="tabs" role="tablist" aria-label="Pilih perayaan"><button role="tab" id="tab-p-natal" aria-selected="true" aria-controls="p-natal" type="button">Natal</button><button role="tab" id="tab-p-eid" aria-selected="false" aria-controls="p-eid" type="button">Idul Fitri</button></div>
-      <div class="sea sea-natal" id="p-natal" role="tabpanel" aria-labelledby="tab-p-natal">
+      <div class="tabs" role="tablist" aria-label="Pilih perayaan"><button role="tab" id="tab-p-imlek" aria-selected="true" aria-controls="p-imlek" type="button">Imlek</button><button role="tab" id="tab-p-natal" aria-selected="false" aria-controls="p-natal" type="button">Natal</button><button role="tab" id="tab-p-eid" aria-selected="false" aria-controls="p-eid" type="button">Idul Fitri</button></div>
+
+      <div class="sea sea-imlek" id="p-imlek" role="tabpanel" aria-labelledby="tab-p-imlek">
+        <div class="stage">
+          <div class="fig l"><img src="dfabf4ca-f612-430a-914b-10ab55bd61dd.webp" alt="Model wanita ber-cheongsam merah bermotif naga emas membawa hamper Imlek MOTHERMAKES" loading="lazy"></div>
+          <div class="mid"><p class="small">Imlek</p><h3 class="gt">Harapan baik, dikemas manis.</h3><p class="t">Keranjang anyaman berisi kue-kue pilihan, angpao, dan teko teh, disusun untuk keluarga, rekan, dan mitra yang Anda hormati.</p><a class="btn btn-gold" href="https://wa.me/628161616185?text=Halo%20MOTHERMAKES%2C%20saya%20ingin%20tahu%20hamper%20Imlek.">Tanyakan hamper</a></div>
+          <div class="fig r"><img src="5cd90319-19f5-416a-b540-046e59b64cab.webp" alt="Model pria berjaket merah marun bermotif naga membawa hamper Imlek MOTHERMAKES" loading="lazy"></div>
+        </div>
+        <div class="duo"><div class="frame"><div class="ph2"><img src="9cab5384-5e83-41f7-a49d-8662a220f6b3.webp" alt="Model wanita ber-cheongsam merah membawa hamper Imlek MOTHERMAKES, suasana Imlek" loading="lazy"></div></div><div class="frame"><div class="ph2"><img src="22d393c6-af1b-47f6-9af1-5b72c3fa5c50.webp" alt="Model pria berjaket brokat merah membawa hamper Imlek MOTHERMAKES, suasana Imlek" loading="lazy"></div></div></div>
+      </div>
+
+      <div class="sea sea-natal" id="p-natal" role="tabpanel" aria-labelledby="tab-p-natal" hidden>
         <div class="stage">
           <div class="fig l"><img src="c684c60e-4b8d-47ae-b33e-7441ecacc8f6.webp" alt="Model wanita berkebaya beludru membawa hamper Natal MOTHERMAKES" loading="lazy"></div>
           <div class="mid"><p class="small">Natal &amp; Tahun Baru</p><h3 class="gt">Kehangatan akhir tahun, dikemas anggun.</h3><p class="t">Kotak bening bertutup bambu, pita linen, dan kue-kue pilihan, siap menjadi hadiah yang membuat penerimanya merasa dipilih.</p><a class="btn btn-gold" href="https://wa.me/628161616185?text=Halo%20MOTHERMAKES%2C%20saya%20ingin%20tahu%20hamper%20Natal%20%26%20Tahun%20Baru.">Tanyakan hamper</a></div>
@@ -382,6 +393,7 @@ html.js .rise.soft.in{transform:none}
         </div>
         <div class="duo"><div class="frame"><div class="ph2"><img src="e44dd37a-509d-4d95-9293-6659f135af43.webp" alt="Model wanita berkebaya beludru membawa hamper Natal MOTHERMAKES, suasana Natal &amp; Tahun Baru" loading="lazy"></div></div><div class="frame"><div class="ph2"><img src="e357be52-d75e-4a20-896d-21a698f2315c.webp" alt="Model pria berjas beludru membawa hamper Natal MOTHERMAKES, suasana Natal &amp; Tahun Baru" loading="lazy"></div></div></div>
       </div>
+
       <div class="sea sea-eid" id="p-eid" role="tabpanel" aria-labelledby="tab-p-eid" hidden>
         <div class="stage">
           <div class="fig l"><img src="b4d3bfc6-c98b-4817-9f43-4a12202ebbca.webp" alt="Model wanita berbusana hijau zamrud membawa hamper Idul Fitri MOTHERMAKES" loading="lazy"></div>
