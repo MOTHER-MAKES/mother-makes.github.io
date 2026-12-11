@@ -463,12 +463,12 @@ html.js .rise.soft.in{transform:none}
   var N=[' (1)',' (2)',' (3)',' (4)',' (5)',' (6)',' (7)',' (8)',' (9)',''];
   var IM='Our recent available packages of Chinese New Year 2023 Hampers\u2014Seek more informations through th';
   var EID='Premium wijsman recipes for our Eid Hampers celebrating a blessed Idul Fitri 2026 \u2728Thoughtfully';
-  var NATAL_NO=105, IMLEK_NO=100; /* nomor foto untuk kartu Natal dan Imlek */
+  var NATAL_NO=105, IMLEK_NO=100, EID_NO=94; /* nomor foto untuk kartu Natal, Imlek, dan Idul Fitri (buka halaman dengan ?nomor di URL untuk melihat nomor tiap foto galeri) */
   function jpg(n){return B+'IMG-20261130-WA'+('0000'+n).slice(-4)+'.jpg'}
   var SETS={
     natal:[[jpg(NATAL_NO)]],
     imlek:[[jpg(IMLEK_NO)],grp(IM,N)],
-    eid:[grp(EID,N.concat([' '])),grp(EID.replace('\u2728','\u2728\uFE0F'),N.concat([' ']))]
+    eid:[[jpg(EID_NO)],grp(EID,N.concat([' '])),grp(EID.replace('\u2728','\u2728\uFE0F'),N.concat([' ']))]
   };
   function load(u,cors){return new Promise(function(r){var i=new Image();if(cors)i.crossOrigin='anonymous';i.onload=function(){r(i.naturalWidth>1?i:null)};i.onerror=function(){r(null)};i.src=u})}
   function best(l){return Promise.all(l.map(function(u){return load(u)})).then(function(a){a=a.filter(Boolean);if(!a.length)return null;a.sort(function(x,y){return y.naturalWidth*y.naturalHeight-x.naturalWidth*x.naturalHeight});return a[0]})}
