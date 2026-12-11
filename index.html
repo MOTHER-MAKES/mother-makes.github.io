@@ -492,7 +492,7 @@ html.js .rise.soft.in{transform:none}
   }
   document.querySelectorAll('.ig').forEach(function(box){
     var k=box.getAttribute('data-set');
-    if(k==='natal'||k==='imlek'){posterCard(box,jpg(k==='natal'?NATAL_NO:IMLEK_NO),function(){plain(box,k)});return}
+    if(k==='natal'||k==='imlek'||k==='eid'){posterCard(box,jpg(k==='natal'?NATAL_NO:k==='imlek'?IMLEK_NO:EID_NO),function(){plain(box,k)});return}
     plain(box,k);
   });
 
